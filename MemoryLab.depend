@@ -1,0 +1,211 @@
+# depslib dependency file v1.0
+1764766713 source:c:\users\gabri\documents\code\memorylab2503\main.cpp
+	<windows.h>
+	<fstream>
+	<string>
+	"memoria.h"
+	"procesos.h"
+	"limpieza.h"
+	"log.h"
+
+1764765811 c:\users\gabri\documents\code\memorylab2503\memoria.h
+	<windows.h>
+
+1764766056 c:\users\gabri\documents\code\memorylab2503\include\procesos.h
+	<string>
+
+1764766056 c:\users\gabri\documents\code\memorylab2503\include\limpieza.h
+	<string>
+	<fstream>
+
+1764766224 c:\users\gabri\documents\code\memorylab2503\include\log.h
+	<string>
+	<fstream>
+	<windows.h>
+	"memoria.h"
+
+1764766056 c:\users\gabri\documents\code\memorylab2503\include\memoria.h
+	<windows.h>
+
+1764766056 source:c:\users\gabri\documents\code\memorylab2503\src\limpieza.cpp
+	"limpieza.h"
+	"memoria.h"
+	"procesos.h"
+	<windows.h>
+
+1764766224 source:c:\users\gabri\documents\code\memorylab2503\src\log.cpp
+	"log.h"
+	"utils.h"
+	<iomanip>
+	<sstream>
+
+1764766146 c:\users\gabri\documents\code\memorylab2503\include\utils.h
+	<string>
+
+1764766056 source:c:\users\gabri\documents\code\memorylab2503\src\memoria.cpp
+	"memoria.h"
+
+1764766056 source:c:\users\gabri\documents\code\memorylab2503\src\procesos.cpp
+	"procesos.h"
+	<windows.h>
+	<tlhelp32.h>
+
+1764766146 source:c:\users\gabri\documents\code\memorylab2503\src\utils.cpp
+	"utils.h"
+	<sstream>
+	<iomanip>
+
+1766150952 source:c:\users\gabri\documents\code\memorylab - servicio\src\limpieza.cpp
+	"limpieza.h"
+	"memoria.h"
+	"procesos.h"
+	"utils.h"
+	<windows.h>
+	<vector>
+	<sstream>
+
+1764766056 c:\users\gabri\documents\code\memorylab - servicio\include\limpieza.h
+	<string>
+	<fstream>
+
+1765032090 c:\users\gabri\documents\code\memorylab - servicio\include\memoria.h
+	<windows.h>
+
+1766150887 c:\users\gabri\documents\code\memorylab - servicio\include\procesos.h
+	<string>
+
+1766146829 source:c:\users\gabri\documents\code\memorylab - servicio\src\log.cpp
+	"log.h"
+	"utils.h"
+	<iomanip>
+	<sstream>
+
+1766143213 c:\users\gabri\documents\code\memorylab - servicio\include\log.h
+	<string>
+	<fstream>
+	<windows.h>
+	"memoria.h"
+
+1766227804 c:\users\gabri\documents\code\memorylab - servicio\include\utils.h
+	<string>
+	<algorithm>
+	<cctype>
+	<windows.h>
+
+1765032090 source:c:\users\gabri\documents\code\memorylab - servicio\src\memoria.cpp
+	"memoria.h"
+
+1766224564 source:c:\users\gabri\documents\code\memorylab - servicio\src\procesos.cpp
+	"procesos.h"
+	<windows.h>
+	<tlhelp32.h>
+
+1766228325 source:c:\users\gabri\documents\code\memorylab - servicio\src\service.cpp
+	<windows.h>
+	"memoria.h"
+	"utils.h"
+
+1766227804 source:c:\users\gabri\documents\code\memorylab - servicio\src\utils.cpp
+	"utils.h"
+	<sstream>
+	<iomanip>
+	<string>
+	<windows.h>
+
+1766152068 source:c:\users\gabri\documents\code\memorylab - servicio\main.cpp
+	<algorithm>
+	<cctype>
+	<windows.h>
+	<fstream>
+	<string>
+	<sstream>
+	<set>
+	"memoria.h"
+	"procesos.h"
+	"limpieza.h"
+	"log.h"
+	"utils.h"
+
+1766074291 source:c:\users\gabri\documents\code\memorylab - servicio\resources\resource.rc
+	<windows.h>
+	"resource.h"
+
+1766074349 c:\users\gabri\documents\code\memorylab - servicio\resources\resource.h
+
+1766074291 source:c:\users\gabri\documents\code\hibryd-memorylab-service\resources\resource.rc
+	<windows.h>
+	"resource.h"
+
+1766074349 c:\users\gabri\documents\code\hibryd-memorylab-service\resources\resource.h
+
+1766484316 source:c:\users\gabri\documents\code\hibryd-memorylab-service\src\limpieza.cpp
+	"limpieza.h"
+	"memoria.h"
+	"procesos.h"
+	"utils.h"
+	<windows.h>
+	<vector>
+	<sstream>
+
+1766404275 c:\users\gabri\documents\code\hibryd-memorylab-service\include\limpieza.h
+	<string>
+	<fstream>
+
+1766404275 c:\users\gabri\documents\code\hibryd-memorylab-service\include\memoria.h
+	<windows.h>
+
+1766404275 c:\users\gabri\documents\code\hibryd-memorylab-service\include\procesos.h
+	<string>
+
+1766404275 c:\users\gabri\documents\code\hibryd-memorylab-service\include\utils.h
+	<string>
+	<algorithm>
+	<cctype>
+	<windows.h>
+
+1766485538 source:c:\users\gabri\documents\code\hibryd-memorylab-service\src\log.cpp
+	"log.h"
+	"utils.h"
+	<iomanip>
+	<sstream>
+
+1766404275 c:\users\gabri\documents\code\hibryd-memorylab-service\include\log.h
+	<string>
+	<fstream>
+	<windows.h>
+	"memoria.h"
+
+1766483794 source:c:\users\gabri\documents\code\hibryd-memorylab-service\src\memoria.cpp
+	"memoria.h"
+
+1766485650 source:c:\users\gabri\documents\code\hibryd-memorylab-service\src\procesos.cpp
+	"procesos.h"
+	<windows.h>
+	<tlhelp32.h>
+
+1766485301 source:c:\users\gabri\documents\code\hibryd-memorylab-service\src\service.cpp
+	<windows.h>
+	"memoria.h"
+	"utils.h"
+
+1766485692 source:c:\users\gabri\documents\code\hibryd-memorylab-service\src\utils.cpp
+	"utils.h"
+	<sstream>
+	<iomanip>
+	<string>
+	<windows.h>
+
+1766488520 source:c:\users\gabri\documents\code\hibryd-memorylab-service\main.cpp
+	<algorithm>
+	<cctype>
+	<windows.h>
+	<fstream>
+	<string>
+	<sstream>
+	<set>
+	"memoria.h"
+	"procesos.h"
+	"limpieza.h"
+	"log.h"
+	"utils.h"
+
